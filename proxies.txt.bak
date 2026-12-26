@@ -1,0 +1,13 @@
+# ESHU CODEX proxy pool — http://user:pass@host:port
+# raw host:port:user:pass lines are also accepted (auto-normalized)
+# pool refreshed 2026-12-26 — 3 credential sets x 10 exits = 30 entries
+http://wkvjnqzq:q38cgbtekew9@45.38.107.97:6014
+http://wkvjnqzq:q38cgbtekew9@38.154.185.97:6370
+http://wkvjnqzq:q38cgbtekew9@198.46.161.42:5092
+http://wkvjnqzq:q38cgbtekew9@64.137.10.153:5803
+http://wkvjnqzq:q38cgbtekew9@104.164.49.38:7693
+http://wkvjnqzq:q38cgbtekew9@23.26.71.145:5628
+http://wkvjnqzq:q38cgbtekew9@104.239.107.47:5699
+http://wkvjnqzq:q38cgbtekew9@23.229.19.94:8689
+http://wkvjnqzq:q38cgbtekew9@2.57.20.2:6983
+http://wkvjnqzq:q38cgbtekew9@198.154.89.151:6242
